@@ -1,0 +1,11 @@
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.csproj.AssemblyReference.cache
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.Properties.Resources.resources
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.csproj.GenerateResource.cache
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.csproj.CoreCompileInputs.cache
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.Form1.resources
+C:\Users\lujai\source\repos\مستشفى\مستشفى\bin\Debug\مستشفى.exe.config
+C:\Users\lujai\source\repos\مستشفى\مستشفى\bin\Debug\مستشفى.exe
+C:\Users\lujai\source\repos\مستشفى\مستشفى\bin\Debug\مستشفى.pdb
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.exe
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\مستشفى.pdb
+C:\Users\lujai\source\repos\مستشفى\مستشفى\obj\Debug\HospitalManagement.Domain.Entities.User.resources
